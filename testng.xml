@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="OrangeHRM Test Suite">
+    <test name="Login Functionality Test">
+        <classes>
+            <class name="com.orangehrm.tests.LoginTests"/>
+        </classes>
+    </test>
+    <test name="AdminPage functionality Test">
+    	<classes>
+      		<class name="com.orangehrm.tests.AdminTests"/>
+    	</classes>
+  </test>
+</suite>
